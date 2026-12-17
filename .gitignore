@@ -1,0 +1,22 @@
+# Verilənlər bazası faylları (proqram işləyən zaman avtomatik yaradılır)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Python keş və mühit faylları
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# İxrac olunan hesabatlar
+exports/
+
+# Redaktor və ƏS faylları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
